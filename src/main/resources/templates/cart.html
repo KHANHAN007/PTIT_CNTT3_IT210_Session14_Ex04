@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <title>Giỏ hàng</title>
+</head>
+<body>
+
+<h2>Giỏ hàng tạm (Reserve)</h2>
+
+<form action="/cart/checkout" method="post">
+  Product ID:
+  <input type="text" name="productId" value="1"/>
+  <br><br>
+
+  Quantity:
+  <input type="number" name="quantity" value="1"/>
+  <br><br>
+
+  <button type="submit">Checkout (Giữ hàng)</button>
+</form>
+
+<hr>
+
+<h3>Thanh toán</h3>
+
+<form action="/cart/confirm" method="post">
+  Order ID:
+  <input type="text" name="orderId"/>
+  <br><br>
+
+  <button type="submit">Thanh toán</button>
+</form>
+
+</body>
+</html>
